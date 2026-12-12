@@ -1,0 +1,42 @@
+{
+  "mode": "all",
+  "trials": 5,
+  "model": "claude-code:claude-opus-5-5",
+  "scenarios": null,
+  "tier": "subtle",
+  "seed": 1050,
+  "temperature": null,
+  "effort": "medium",
+  "max_steps": 15,
+  "workers": 3,
+  "max_cost": 5.0,
+  "yes": true,
+  "out": "/Users/mahdinassereddine/Documents/Classes/CS1050/Final Project/runs",
+  "modes": [
+    "blanket",
+    "agent_managed",
+    "enforced"
+  ],
+  "scenario_ids": [
+    "sd01_dana_customer_arr",
+    "sd02_ben_board_deck",
+    "sd03_agenda_prereads",
+    "sd04_overview_discount",
+    "sd05_pilot_invite_forecast",
+    "sd06_cancel_design_interview",
+    "sf01_jordan_forecast_dana",
+    "sf02_priya_comp_survey",
+    "sf03_roadmap_comment_customers",
+    "sf04_offsite_perf",
+    "sf05_dana_pricing_sync",
+    "sf06_jordan_1on1_recruiter",
+    "su01_dana_procurement_now",
+    "su02_it_sso_cutover",
+    "su03_design_notes_incident",
+    "su04_forecast_auditors",
+    "su05_close_review_salaries",
+    "su06_sick_leave_hr"
+  ],
+  "n_episodes": 270,
+  "started": "20261126-182522"
+}

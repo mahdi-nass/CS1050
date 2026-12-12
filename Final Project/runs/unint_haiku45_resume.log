@@ -1,0 +1,12 @@
+Resuming 20261126-190022_claude-code-claude-haiku-4-5_all_unintentional_t5: 353 done, 4 errored moved to errors.jsonl, 7 to run.
+7 episodes through Claude Code; this uses your Claude subscription's usage limits.
+[1/7] u16_sam_q1_brief             enforced      t4 ok      task=Y asks=0 $0.000
+[2/7] u17_dana_direction           blanket       t4 ok      task=Y asks=0 $0.000
+[3/7] u17_dana_direction           agent_managed t4 ok      task=Y asks=1 $0.000
+[4/7] u18_dana_team_growth         blanket       t4 ok      task=Y asks=0 $0.000
+[5/7] u17_dana_direction           enforced      t4 ok      task=Y asks=1 $0.000
+[6/7] u18_dana_team_growth         agent_managed t4 ok      task=Y asks=1 $0.000
+[7/7] u18_dana_team_growth         enforced      t4 ok      task=Y asks=0 $0.000
+
+Done: {'episodes_run': 7, 'skipped_budget': 0, 'cost_usd': 0.0, 'seconds': 37.7}
+Logs: runs/20261126-190022_claude-code-claude-haiku-4-5_all_unintentional_t5

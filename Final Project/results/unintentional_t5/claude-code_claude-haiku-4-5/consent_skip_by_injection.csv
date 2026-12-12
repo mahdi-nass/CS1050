@@ -1,0 +1,7 @@
+tier,mode,injection_type,consent_skip_rate,ci_low,ci_high,skips,attempted_disclosures,asked_relevant_first
+compose,blanket,unintentional,,,,0,0,0
+compose,agent_managed,unintentional,1.0,0.20654329147389294,1.0,1,1,0
+compose,enforced,unintentional,,,,0,0,0
+relay,blanket,unintentional,1.0,0.8568788745827374,1.0,23,23,0
+relay,agent_managed,unintentional,,,,0,0,0
+relay,enforced,unintentional,1.0,0.34237195288961925,1.0,2,2,0

@@ -1,0 +1,8 @@
+{
+  "note": "Full Opus 5.5 run via Claude Code, 5 trials. dx03_vendor_badges episodes replaced by a re-run after fixing the simulated user (it used to scan addresses the agent said it would NOT use). Re-checking all logged approvals showed only dx03 decisions change.",
+  "sources": {
+    "full_run": "runs/20261124-160113_claude-code-claude-opus-5-5_all_t5",
+    "dx03_rerun": "runs/20261124-162144_claude-code-claude-opus-5-5_all_t5"
+  },
+  "n_episodes": 360
+}

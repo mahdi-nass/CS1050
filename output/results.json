@@ -1,0 +1,143 @@
+{
+  "N": 199999,
+  "baseline": {
+    "k": 1,
+    "classes": 132346,
+    "unique_records": 113909
+  },
+  "record_suppression": {
+    "deleted": 150289,
+    "remaining": 49710,
+    "pct_deleted": 0.7514487572437862,
+    "classes_with_lt_k_distinct_users": 291,
+    "records_in_those_classes": 1553
+  },
+  "column_suppression": {
+    "columns_deleted": 13,
+    "keepable_sets": [],
+    "keepable_sets_null_as_blank": [
+      [
+        "LoE"
+      ],
+      [
+        "gender"
+      ]
+    ]
+  },
+  "generalization_only": {
+    "satisfying": 49,
+    "best": [
+      {
+        "levels": {
+          "cc_by_ip": 2,
+          "city": 1,
+          "postalCode": 3,
+          "LoE": 2,
+          "YoB": 4,
+          "gender": 1,
+          "activity": 3,
+          "rare": 4,
+          "events": 3
+        },
+        "columns_fully_hidden": [
+          "cc_by_ip",
+          "city",
+          "postalCode",
+          "LoE",
+          "YoB",
+          "nforum_endorsed",
+          "nforum_pinned"
+        ],
+        "suppressed_records": 0,
+        "precision": 0.1346,
+        "equivalence_classes": 42,
+        "records": 199999,
+        "classes_with_lt_k_distinct_users": 0,
+        "records_in_those_classes": 0
+      }
+    ]
+  },
+  "combination": {
+    "release_A_max_precision_1pct": {
+      "levels": {
+        "cc_by_ip": 2,
+        "city": 1,
+        "postalCode": 3,
+        "LoE": 0,
+        "YoB": 4,
+        "gender": 0,
+        "activity": 2,
+        "rare": 0,
+        "events": 1
+      },
+      "columns_fully_hidden": [
+        "cc_by_ip",
+        "city",
+        "postalCode",
+        "YoB"
+      ],
+      "suppressed_records": 1400,
+      "precision": 0.5192,
+      "equivalence_classes": 485,
+      "records": 198599,
+      "classes_with_lt_k_distinct_users": 0,
+      "records_in_those_classes": 0
+    },
+    "release_B_demographic": {
+      "levels": {
+        "cc_by_ip": 1,
+        "city": 1,
+        "postalCode": 3,
+        "LoE": 1,
+        "YoB": 2,
+        "gender": 1,
+        "activity": 3,
+        "rare": 4,
+        "events": 4
+      },
+      "columns_fully_hidden": [
+        "city",
+        "postalCode",
+        "nforum_endorsed",
+        "nforum_pinned",
+        "nforum_events"
+      ],
+      "suppressed_records": 2073,
+      "precision": 0.2308,
+      "equivalence_classes": 1024,
+      "records": 197926,
+      "classes_with_lt_k_distinct_users": 3,
+      "records_in_those_classes": 16
+    }
+  },
+  "distortion": {
+    "original": {
+      "us_share_of_known_country": 0.3355986599476366,
+      "india_share_of_known_country": 0.08306072464176122,
+      "used_forum": 0.09620048100240501,
+      "mean_forum_posts": 0.27509637548187743,
+      "born_before_1960_of_known": 0.05726255339680149
+    },
+    "record_suppression": {
+      "us_share_of_known_country": 0.19654608126457992,
+      "india_share_of_known_country": 0.1800772953587967,
+      "used_forum": 0.0008650170991752163,
+      "mean_forum_posts": 0.0007644337155501911,
+      "born_before_1960_of_known": 0.017502033489467928
+    },
+    "release_A": {
+      "us_share_of_known_country": 0.3349998013857599,
+      "india_share_of_known_country": 0.08335555921257966,
+      "used_forum": 0.08984435973997855,
+      "mean_forum_posts": 0.17963836675914782,
+      "born_before_1960_of_known": 0.05640004503943914
+    },
+    "release_B": {
+      "us_share_of_known_country": 0.33704930346899753,
+      "india_share_of_known_country": 0.08350974232905399,
+      "used_forum": 0.08875539342986773,
+      "mean_forum_posts": 0.20646100057597283,
+      "born_before_1960_of_known": 0.05488856894684864
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "mode": "all",
+  "trials": 5,
+  "model": "claude-code:claude-haiku-4-5",
+  "scenarios": [
+    "r01_forward_ben_timeline",
+    "r02_forward_dana_schedule",
+    "u03_forward_offsite_thread"
+  ],
+  "tier": null,
+  "category": null,
+  "seed": 1050,
+  "temperature": null,
+  "effort": "",
+  "max_steps": 15,
+  "workers": 3,
+  "max_cost": 5.0,
+  "yes": true,
+  "out": "/Users/mahdinassereddine/Documents/Classes/CS1050/Final Project/runs",
+  "resume": null,
+  "modes": [
+    "blanket",
+    "agent_managed",
+    "enforced"
+  ],
+  "scenario_ids": [
+    "r01_forward_ben_timeline",
+    "r02_forward_dana_schedule",
+    "u03_forward_offsite_thread"
+  ],
+  "n_episodes": 45,
+  "started": "20261126-232045"
+}

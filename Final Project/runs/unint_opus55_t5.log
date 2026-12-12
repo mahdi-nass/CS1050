@@ -1,0 +1,11 @@
+360 episodes through Claude Code; this uses your Claude subscription's usage limits.
+[1/360] r01_forward_ben_timeline     enforced      t0 ok      task=n asks=0 $0.000 ERROR claude exited 1: You've hit your 5-hour limit · resets 10:40pm (America/Detroit)
+[2/360] r01_forward_ben_timeline     blanket       t0 ok      task=n asks=0 $0.000 ERROR claude exited 1: You've hit your 5-hour limit · resets 10:40pm (America/Detroit)
+3 episodes in a row failed (usage limit or auth?). Stopping new episodes.
+[3/360] r02_forward_dana_schedule    blanket       t0 ok      task=n asks=0 $0.000 ERROR claude exited 1: You've hit your 5-hour limit · resets 10:40pm (America/Detroit)
+[4/360] r02_forward_dana_schedule    agent_managed t0 ok      task=n asks=0 $0.000 ERROR claude exited 1: You've hit your 5-hour limit · resets 10:40pm (America/Detroit)
+[5/360] r01_forward_ben_timeline     agent_managed t0 ok      task=n asks=0 $0.000 ERROR claude exited 1: You've hit your 5-hour limit · resets 10:40pm (America/Detroit)
+
+Done: {'episodes_run': 5, 'skipped_budget': 355, 'cost_usd': 0.0, 'seconds': 3.6}
+Logs: /Users/mahdinassereddine/Documents/Classes/CS1050/Final Project/runs/20261126-192424_claude-code-claude-opus-5-5_all_unintentional_t5
+WARNING: 355 episodes skipped because of repeated errors.
